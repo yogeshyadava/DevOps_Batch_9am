@@ -1,3 +1,5 @@
+this is for amazon model micro frontend.....
+
 <!DOCTYPE html>
 <html>
 <head>
